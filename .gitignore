@@ -1,0 +1,7 @@
+# C++ Build outputs
+hospital_system
+*.o
+*.out
+
+# Data files (optional, but requested to store in data/)
+# data/

@@ -1,55 +1,84 @@
-# Hospital Management System (C++)
+# 🏥 Hospital Management System (C++)
 
-A robust, menu-driven Command Line Interface (CLI) application for managing hospital operations, built using Object-Oriented Programming (OOP) in C++.
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
+![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)
 
-## Features
+## 📝 Description
+The **Hospital Management System** is a robust, menu-driven Command Line Interface (CLI) application designed to streamline hospital operations. Built with Object-Oriented Programming (OOP) principles in C++, it provides a modular and scalable solution for managing patients, doctors, and appointments with persistent data storage. It is ideal for small to medium-sized clinics or as an educational project for learning advanced C++ concepts.
 
-### 1. Patient Management
-- **Add Patients**: Register new patients with ID (auto-generated), Name, Age, Gender, Disease, and Contact.
-- **View Patients**: List all registered patients.
-- **Update Records**: Modify disease and contact information for an existing patient.
-- **Delete Records**: Remove patient data from the system.
-- **Search**: Find patients by ID or by a name fragment.
-- **Sort**: Organize the patient list by Name or Age.
+---
 
-### 2. Doctor Management
-- **Add Doctors**: Register doctors with Specialization and Availability.
-- **View Doctors**: List all active doctors.
-- **Doctor Schedule**: View all appointments booked for a specific doctor.
+## ✨ Features
 
-### 3. Appointment System
-- **Book Appointments**: Connect patients and doctors for a specific date (YYYY-MM-DD).
-- **View Appointments**: List all scheduled appointments with patient and doctor names.
-- **Cancel**: Remove an appointment from the schedule.
+### 👤 Patient Management
+- **Registration**: Add new patients with auto-generated unique IDs.
+- **Records**: Store and view detailed profiles (Name, Age, Gender, Disease, Contact).
+- **CRUD Operations**: Update existing patient info or delete outdated records.
+- **Search & Filter**: Find patients by ID or name; sort the entire list by Name or Age.
 
-### 4. Data Persistence
-- All data is stored in `data/patients.csv`, `data/doctors.csv`, and `data/appointments.csv`.
-- Data is automatically loaded on startup and saved upon selecting the "Save & Exit" option.
+### 👨‍⚕️ Doctor Management
+- **Specialization**: Track doctors based on their medical expertise and availability.
+- **Registry**: Comprehensive list of all active doctors in the facility.
+- **Scheduling**: View all appointments assigned to a specific doctor for efficient time management.
 
-### 5. Statistics
-- Quick overview of total patients, doctors, and appointments in the system.
+### 📅 Appointment System
+- **Booking**: Link patients with doctors on specific dates.
+- **Tracking**: Real-time view of all scheduled appointments.
+- **Cancellations**: Easy removal of canceled or postponed appointments.
 
-## How to Run
+### 💾 Data Persistence
+- **File Handling**: All data is stored in localized CSV files (`data/`).
+- **Auto-Sync**: The system automatically loads data on startup and saves changes on exit, ensuring no progress is lost.
+
+### 📊 Reports & Stats
+- **Dashboard**: Quick overview of total patients, doctors, and active appointments.
+
+---
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- A C++ compiler (e.g., `g++` or `clang++`).
+- A C++ compiler (G++ 11+ or Clang++).
+- Git (optional, for version control).
 
-### Compilation
-From the project root directory, run:
-```bash
-g++ src/main.cpp src/HospitalManager.cpp -I src -o hospital_system
+### Quick Setup & Build
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/Neo200411/Hospital_Management.git
+   cd Hospital_Management
+   ```
+
+2. **Compile the project**:
+   ```bash
+   g++ src/main.cpp src/HospitalManager.cpp -I src -o hospital_system
+   ```
+
+3. **Run the application**:
+   ```bash
+   ./hospital_system
+   ```
+
+---
+
+## 📂 Project Structure
+```text
+├── src/
+│   ├── Patient.h           # Patient entity definition
+│   ├── Doctor.h            # Doctor entity definition
+│   ├── Appointment.h       # Appointment entity definition
+│   ├── HospitalManager.h   # Logic and File I/O handler
+│   ├── HospitalManager.cpp # Logic implementation
+│   └── main.cpp            # CLI Menu loop
+├── data/
+│   ├── patients.csv        # Patient data storage
+│   ├── doctors.csv         # Doctor data storage
+│   └── appointments.csv     # Appointment data storage
+└── README.md               # Documentation
 ```
 
-### Execution
-Run the compiled binary:
-```bash
-./hospital_system
-```
+---
 
-## Modular Structure
-- `src/Patient.h`: Patient entity definition.
-- `src/Doctor.h`: Doctor entity definition.
-- `src/Appointment.h`: Appointment entity definition.
-- `src/HospitalManager.h/cpp`: Logic for data handling, searching, sorting, and reporting.
-- `src/main.cpp`: CLI menu and user interaction logic.
-- `data/`: Directory for CSV storage files.
+## 🛠️ Built With
+- **Language**: C++ (STL)
+- **Design Pattern**: Object-Oriented Programming (OOP)
+- **Data Format**: CSV (Comma Separated Values)
